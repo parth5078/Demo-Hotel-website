@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Gir Kathiyawadi Restaurant in Mehsana. Book a table, ask questions, or send us a message.">
+    <meta name="keywords" content="Contact, Book Table, Restaurant Location, Mehsana, Phone, Email">
+    <meta name="author" content="Demo Portfolio">
+    <title>Contact Us - Gir Kathiyawadi Restaurant | Mehsana</title>
+    
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/animations.css">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen">
+        <div class="loader">
+            <div class="spinner"></div>
+            <h2>Gir Kathiyawadi</h2>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <a href="index.html">
+                    <h1>Gir <span class="accent">Kathiyawadi</span></h1>
+                </a>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="menu.html" class="nav-link">Menu</a></li>
+                <li class="nav-item"><a href="gallery.html" class="nav-link">Gallery</a></li>
+                <li class="nav-item"><a href="contact.html" class="nav-link active">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="page-header-overlay"></div>
+        <div class="container">
+            <h1>Contact Us</h1>
+            <p>Get in Touch</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Contact Information</h2>
+                <p class="section-subtitle">We'd love to hear from you</p>
+                <div class="section-divider"></div>
+            </div>
+
+            <div class="contact-content">
+                <!-- Contact Form -->
+                <div class="contact-form-wrapper">
+                    <h3>Send us a Message</h3>
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+                            <span class="error-message" id="nameError"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                            <span class="error-message" id="emailError"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required>
+                            <span class="error-message" id="phoneError"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <select id="subject" name="subject">
+                                <option value="">Select a subject</option>
+                                <option value="booking">Table Booking</option>
+                                <option value="inquiry">General Inquiry</option>
+                                <option value="feedback">Feedback</option>
+                                <option value="catering">Catering Service</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Write your message here" required></textarea>
+                            <span class="error-message" id="messageError"></span>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                    <div class="form-success" id="formSuccess">
+                        <h4>✅ Message Sent Successfully!</h4>
+                        <p>Thank you for contacting us. We will get back to you soon.</p>
+                    </div>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="contact-info-wrapper">
+                    <div class="contact-info-card">
+                        <div class="info-icon">📍</div>
+                        <h4>Address</h4>
+                        <p>Main Road, Near Bus Stand</p>
+                        <p>Mehsana, Gujarat - 382002</p>
+                        <p>India</p>
+                    </div>
+                    <div class="contact-info-card">
+                        <div class="info-icon">📞</div>
+                        <h4>Phone</h4>
+                        <p>+91 98765 43210</p>
+                        <p>+91 87654 32109</p>
+                    </div>
+                    <div class="contact-info-card">
+                        <div class="info-icon">✉️</div>
+                        <h4>Email</h4>
+                        <p>info@girkathiyawadi.demo</p>
+                        <p>booking@girkathiyawadi.demo</p>
+                    </div>
+                    <div class="contact-info-card">
+                        <div class="info-icon">🕐</div>
+                        <h4>Opening Hours</h4>
+                        <p>Monday - Sunday</p>
+                        <p>11:00 AM - 11:00 PM</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="map-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Find Us</h2>
+                <p class="section-subtitle">Located in the heart of Mehsana</p>
+                <div class="section-divider"></div>
+            </div>
+            <div class="map-container">
+                <div class="map-placeholder">
+                    <span>🗺️ Google Maps Placeholder</span>
+                    <p>Add real Google Maps embed here</p>
+                    <small>Use Google Maps Embed API to show the actual restaurant location</small>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Frequently Asked Questions</h2>
+                <p class="section-subtitle">Find answers to common questions</p>
+                <div class="section-divider"></div>
+            </div>
+            <div class="faq-accordion">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Do you accept reservations?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes, we accept reservations for groups of 4 or more. You can call us or use the contact form to book a table in advance.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Do you offer catering services?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes, we offer catering services for weddings, parties, and corporate events. Please contact us for more details and customized packages.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Is parking available?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes, we have ample parking space available for our customers. The parking area is secure and conveniently located near the restaurant entrance.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Do you have vegetarian options only?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes, we are a 100% vegetarian restaurant. All our dishes are prepared without any non-vegetarian ingredients.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Do you accept digital payments?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes, we accept all major digital payment methods including UPI, credit/debit cards, and mobile wallets.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Note Section -->
+    <section class="menu-note">
+        <div class="container">
+            <div class="note-card">
+                <h3>📝 Contact Note</h3>
+                <p>All contact information provided in this page is for demonstration purposes only. This is a demo portfolio website and not the official restaurant website. Please verify the actual contact details before visiting or contacting the restaurant.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Visit?</h2>
+                <p>We look forward to serving you delicious Kathiyawadi food</p>
+                <div class="cta-buttons">
+                    <a href="tel:+919876543210" class="btn btn-primary">📞 Call Now</a>
+                    <a href="https://wa.me/919876543210" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">💬 WhatsApp</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>Gir <span class="accent">Kathiyawadi</span></h3>
+                    <p>Authentic Kathiyawadi Taste in Mehsana</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Info</h4>
+                    <p>📍 Main Road, Mehsana, Gujarat</p>
+                    <p>📞 +91 98765 43210</p>
+                    <p>✉️ info@girkathiyawadi.demo</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Gir Kathiyawadi Restaurant Demo. All rights reserved.</p>
+                <p class="demo-notice">This is a demo website created for portfolio purposes only. It is not the official website of Gir Kathiyawadi.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scrollTop">↑</button>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/919876543210" class="floating-whatsapp" target="_blank" rel="noopener noreferrer">
+        <span>💬</span>
+    </a>
+
+    <!-- Floating Call Button -->
+    <a href="tel:+919876543210" class="floating-call">
+        <span>📞</span>
+    </a>
+
+    <!-- JavaScript Files -->
+    <script src="js/script.js"></script>
+    <script src="js/contact.js"></script>
+</body>
+</html>

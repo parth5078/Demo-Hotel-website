@@ -1,0 +1,660 @@
+/* ============================================
+   GIR KATHIYAWADI RESTAURANT - RESPONSIVE CSS
+   Mobile-First Responsive Design
+   ============================================ */
+
+/* Extra Small Devices (phones, 480px and down) */
+@media only screen and (max-width: 480px) {
+    .container {
+        padding: 0 15px;
+    }
+
+    /* Navigation */
+    .nav-brand h1 {
+        font-size: 1.4rem;
+    }
+
+    .hamburger {
+        display: flex;
+    }
+
+    .nav-menu {
+        position: fixed;
+        top: 70px;
+        left: -100%;
+        width: 100%;
+        height: calc(100vh - 70px);
+        background: var(--darker-bg);
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 30px;
+        transition: var(--transition);
+    }
+
+    .nav-menu.active {
+        left: 0;
+    }
+
+    .nav-link {
+        font-size: 1.2rem;
+    }
+
+    /* Hero Section */
+    .hero-title {
+        font-size: 2rem;
+    }
+
+    .hero-subtitle {
+        font-size: 1.1rem;
+    }
+
+    .hero-location {
+        font-size: 1rem;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .btn {
+        width: 100%;
+        text-align: center;
+    }
+
+    /* Section Headers */
+    .section-title {
+        font-size: 1.8rem;
+    }
+
+    .section-subtitle {
+        font-size: 1rem;
+    }
+
+    /* Featured Dishes */
+    .dishes-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    /* Features Grid */
+    .features-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    /* Reviews */
+    .review-card {
+        padding: 25px 20px;
+    }
+
+    .review-text {
+        font-size: 1rem;
+    }
+
+    /* Gallery Preview */
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Location Preview */
+    .location-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .map-placeholder {
+        height: 250px;
+    }
+
+    /* Page Header */
+    .page-header {
+        height: 200px;
+        margin-top: 60px;
+    }
+
+    .page-header h1 {
+        font-size: 2rem;
+    }
+
+    .page-header p {
+        font-size: 1rem;
+    }
+
+    /* About Page */
+    .about-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .about-text h2 {
+        font-size: 1.8rem;
+    }
+
+    /* Values Grid */
+    .values-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Stats Section */
+    .stats-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+    }
+
+    .stat-item h3 {
+        font-size: 2rem;
+    }
+
+    /* Team Grid */
+    .team-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Menu Grid */
+    .menu-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Gallery Filters */
+    .gallery-filters {
+        gap: 10px;
+    }
+
+    .filter-btn {
+        padding: 8px 18px;
+        font-size: 0.9rem;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Lightbox */
+    .lightbox-prev,
+    .lightbox-next {
+        position: fixed;
+        top: auto;
+        bottom: 20px;
+        transform: none;
+        padding: 15px;
+        font-size: 2rem;
+    }
+
+    .lightbox-prev {
+        left: 20px;
+    }
+
+    .lightbox-next {
+        right: 20px;
+    }
+
+    .lightbox-close {
+        top: 20px;
+        right: 20px;
+        font-size: 2rem;
+    }
+
+    .lightbox-caption h3 {
+        font-size: 1.2rem;
+    }
+
+    /* Contact Page */
+    .contact-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .contact-form-wrapper {
+        padding: 25px;
+    }
+
+    .contact-info-wrapper {
+        gap: 15px;
+    }
+
+    .contact-info-card {
+        padding: 20px;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .contact-info-card .info-icon {
+        margin: 0 auto;
+    }
+
+    /* FAQ Section */
+    .faq-question {
+        padding: 15px 20px;
+    }
+
+    .faq-question span:first-child {
+        font-size: 1rem;
+    }
+
+    /* Footer */
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    /* Floating Buttons */
+    .floating-whatsapp,
+    .floating-call {
+        width: 45px;
+        height: 45px;
+        font-size: 1.3rem;
+    }
+
+    .floating-call {
+        bottom: 85px;
+    }
+
+    .scroll-top {
+        width: 45px;
+        height: 45px;
+        font-size: 1.3rem;
+    }
+}
+
+/* Small Devices (landscape phones, 481px to 768px) */
+@media only screen and (min-width: 481px) and (max-width: 768px) {
+    /* Navigation */
+    .nav-brand h1 {
+        font-size: 1.5rem;
+    }
+
+    .hamburger {
+        display: flex;
+    }
+
+    .nav-menu {
+        position: fixed;
+        top: 70px;
+        left: -100%;
+        width: 100%;
+        height: calc(100vh - 70px);
+        background: var(--darker-bg);
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 30px;
+        transition: var(--transition);
+    }
+
+    .nav-menu.active {
+        left: 0;
+    }
+
+    /* Hero Section */
+    .hero-title {
+        font-size: 2.5rem;
+    }
+
+    .hero-subtitle {
+        font-size: 1.2rem;
+    }
+
+    /* Section Headers */
+    .section-title {
+        font-size: 2rem;
+    }
+
+    /* Featured Dishes */
+    .dishes-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    /* Features Grid */
+    .features-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Gallery Preview */
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Location Preview */
+    .location-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    /* Page Header */
+    .page-header {
+        height: 250px;
+    }
+
+    .page-header h1 {
+        font-size: 2.5rem;
+    }
+
+    /* About Page */
+    .about-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    /* Values Grid */
+    .values-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Stats Section */
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Team Grid */
+    .team-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Menu Grid */
+    .menu-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Gallery Grid */
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Contact Page */
+    .contact-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    /* Footer */
+    .footer-content {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Medium Devices (tablets, 769px to 1024px) */
+@media only screen and (min-width: 769px) and (max-width: 1024px) {
+    /* Navigation */
+    .nav-brand h1 {
+        font-size: 1.6rem;
+    }
+
+    .nav-menu {
+        gap: 20px;
+    }
+
+    .nav-link {
+        font-size: 0.95rem;
+    }
+
+    /* Hero Section */
+    .hero-title {
+        font-size: 3rem;
+    }
+
+    /* Section Headers */
+    .section-title {
+        font-size: 2.2rem;
+    }
+
+    /* Featured Dishes */
+    .dishes-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Features Grid */
+    .features-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Gallery Preview */
+    .gallery-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    /* Location Preview */
+    .location-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    /* Page Header */
+    .page-header {
+        height: 280px;
+    }
+
+    /* About Page */
+    .about-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    /* Values Grid */
+    .values-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Stats Section */
+    .stats-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    /* Team Grid */
+    .team-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    /* Menu Grid */
+    .menu-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Gallery Grid */
+    .gallery-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    /* Contact Page */
+    .contact-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    /* Footer */
+    .footer-content {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* Large Devices (desktops, 1025px to 1200px) */
+@media only screen and (min-width: 1025px) and (max-width: 1200px) {
+    /* Navigation */
+    .nav-menu {
+        gap: 25px;
+    }
+
+    /* Hero Section */
+    .hero-title {
+        font-size: 3.5rem;
+    }
+
+    /* Featured Dishes */
+    .dishes-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    /* Features Grid */
+    .features-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    /* Gallery Preview */
+    .gallery-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    /* Location Preview */
+    .location-content {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    /* About Page */
+    .about-content {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    /* Values Grid */
+    .values-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    /* Team Grid */
+    .team-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    /* Menu Grid */
+    .menu-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Gallery Grid */
+    .gallery-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    /* Contact Page */
+    .contact-content {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    /* Footer */
+    .footer-content {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* Extra Large Devices (large desktops, 1201px and up) */
+@media only screen and (min-width: 1201px) {
+    /* Navigation */
+    .nav-menu {
+        gap: 30px;
+    }
+
+    /* Hero Section */
+    .hero-title {
+        font-size: 4rem;
+    }
+
+    /* Featured Dishes */
+    .dishes-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    /* Features Grid */
+    .features-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    /* Gallery Preview */
+    .gallery-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    /* Location Preview */
+    .location-content {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    /* About Page */
+    .about-content {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    /* Values Grid */
+    .values-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    /* Team Grid */
+    .team-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    /* Menu Grid */
+    .menu-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    /* Gallery Grid */
+    .gallery-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    /* Contact Page */
+    .contact-content {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    /* Footer */
+    .footer-content {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* Landscape Mode Adjustments */
+@media only screen and (max-height: 500px) and (orientation: landscape) {
+    .hero {
+        height: auto;
+        min-height: 100vh;
+        padding: 100px 0;
+    }
+
+    .hero-title {
+        font-size: 2rem;
+    }
+
+    .section {
+        padding: 40px 0;
+    }
+
+    .nav-menu {
+        top: 60px;
+        height: calc(100vh - 60px);
+    }
+}
+
+/* Print Styles */
+@media print {
+    .navbar,
+    .loading-screen,
+    .scroll-top,
+    .floating-whatsapp,
+    .floating-call,
+    .lightbox,
+    .hamburger {
+        display: none !important;
+    }
+
+    body {
+        background: white;
+        color: black;
+    }
+
+    .hero {
+        background: none;
+        height: auto;
+        padding: 40px 0;
+    }
+
+    section {
+        padding: 30px 0;
+    }
+
+    .btn {
+        display: none;
+    }
+}
